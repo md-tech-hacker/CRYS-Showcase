@@ -8,7 +8,7 @@
 Your anime library, episode progress, and release calendar in one place.</p>
 
 <p>
-  <a href="https://github.com/md-tech-hacker/CRYS-Showcase/releases/latest"><img alt="Latest CRYS release" src="https://img.shields.io/github/v/release/md-tech-hacker/CRYS-Showcase?sort=semver&amp;style=flat-square&amp;label=release&amp;color=bd5a16"></a>
+  <a href="https://github.com/md-tech-hacker/CRYS-Showcase/releases/latest"><img alt="Latest CRYS release" src="https://img.shields.io/github/v/release/md-tech-hacker/CRYS-Showcase?sort=semver&amp;style=flat-square&amp;label=release&amp;color=bd5a16&amp;cacheSeconds=300"></a>
   <img alt="Platform Android 7.0 and later" src="https://img.shields.io/badge/platform-Android%207.0%2B-232323?style=flat-square">
 </p>
 
