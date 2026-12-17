@@ -15,8 +15,6 @@ Your anime library, episode progress, and release calendar in one place.</p>
 <p><a href="https://github.com/md-tech-hacker/CRYS-Showcase/releases/latest/download/CRYS-Android.apk"><strong>Download APK ↓</strong></a> &nbsp;·&nbsp; <a href="https://github.com/md-tech-hacker/CRYS-Showcase/releases/latest">Release details</a></p>
 
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="docs/showcase/hero-mobile-dark.webp">
-  <source media="(max-width: 600px)" srcset="docs/showcase/hero-mobile-light.webp">
   <source media="(prefers-color-scheme: dark)" srcset="docs/showcase/hero-dark.webp">
   <source media="(prefers-color-scheme: light)" srcset="docs/showcase/hero-light.webp">
   <img src="docs/showcase/hero-dark.webp" width="1500" alt="CRYS product showcase with real Home, Library, and Schedule previews">
@@ -28,47 +26,47 @@ Your anime library, episode progress, and release calendar in one place.</p>
 
 CRYS is an Android anime tracker for the shows you’re watching now and the ones you want to remember. Keep your place across episodes and seasons, organize your library, and see what’s airing next.
 
-- **Track progress** across released episodes, seasons, and movies.
-- **Keep your watch history** while following a new season in Currently watching.
-- **Follow releases** with a personal schedule, reminders, quiet hours, and your time zone.
-- **Build your library** with catalog search, anime links, ratings, notes, and favorites.
-- **Sync across devices** with Google sign-in and an offline copy on Android.
+| | What you can do |
+| --- | --- |
+| **Track your progress** | Check off released episodes, mark a range, and manage progress by season or movie. |
+| **Keep your watch history** | A series can appear in Watched and Currently watching when you return for a new season. |
+| **Follow releases** | Monitor selected series and manage reminders, quiet hours, and your time zone. |
+| **Build your library** | Search the catalog, import supported anime links, and add ratings, notes, and favorites. |
+| **Pick up on another device** | Sign in with Google to sync your library. The Android app keeps an offline copy and queues edits until you reconnect. |
 
-## A look inside on mobile
+## A look inside
 
-These phone-sized browser captures show CRYS with Alex’s fictional demo library.
+**Home and Library** bring your next episodes, current progress, favorites, and watch history into view.
 
-### Home
+<div align="center">
+  <img src="docs/showcase/screenshots/home-mobile.webp" alt="CRYS Home with a featured anime, library counts, and currently watching titles" width="46%">
+  <img src="docs/showcase/screenshots/library-mobile.webp" alt="CRYS Library with list filters, posters, and episode progress" width="46%">
+</div>
 
-Pick up the series you’re watching and see what’s airing next.
+**Schedule and Episodes** let you check when a release is due and see exactly which episodes you’ve watched.
 
-<p align="center"><img src="docs/showcase/screenshots/home-mobile.webp" alt="CRYS Home with a featured anime, library counts, and currently watching titles" width="430"></p>
+<div align="center">
+  <img src="docs/showcase/screenshots/schedule-mobile.webp" alt="Weekly release calendar and upcoming episodes in CRYS" width="46%">
+  <img src="docs/showcase/screenshots/episodes-mobile.webp" alt="Episode checklist on a CRYS series page" width="46%">
+</div>
 
-### Library
+**Profile and Settings** put your collection, statistics, sync, reminders, and quiet hours within reach. Alex is a fictional demo profile with sample activity.
 
-Filter by watch status and keep completed seasons in your Watched history.
-
-<p align="center"><img src="docs/showcase/screenshots/library-mobile.webp" alt="CRYS Library with watch-status filters, posters, and episode progress" width="430"></p>
-
-### Profile
-
-See your collection, favorites, watch statistics, and sync status.
-
-<p align="center"><img src="docs/showcase/screenshots/profile-mobile.webp" alt="Alex’s CRYS profile with sample library statistics and sync controls" width="430"></p>
-
-### Settings
-
-Set your release reminders, quiet hours, and sync preferences.
-
-<p align="center"><img src="docs/showcase/screenshots/settings-mobile.webp" alt="CRYS Settings with release sync, notification settings, and quiet hours" width="430"></p>
+<div align="center">
+  <img src="docs/showcase/screenshots/profile-mobile.webp" alt="Alex’s CRYS profile with sample library statistics and account controls" width="46%">
+  <img src="docs/showcase/screenshots/settings-mobile.webp" alt="CRYS Settings showing account and release synchronization preferences" width="46%">
+</div>
 
 <details>
-<summary>More mobile screens</summary>
+<summary>Explore and desktop browser previews</summary>
 <br>
-<p align="center"><img src="docs/showcase/screenshots/schedule-mobile.webp" alt="CRYS mobile release calendar and upcoming episodes" width="430"></p>
-<p align="center"><img src="docs/showcase/screenshots/episodes-mobile.webp" alt="CRYS mobile episode checklist and progress" width="430"></p>
-<p align="center"><img src="docs/showcase/screenshots/explore-mobile.webp" alt="CRYS mobile Explore catalog and anime search" width="430"></p>
+<div align="center">
+  <img src="docs/showcase/screenshots/home-desktop.webp" alt="CRYS Home in a wide browser with desktop sidebar navigation" width="100%">
+  <p><a href="docs/showcase/screenshots/library-desktop.webp">Desktop Library</a> &nbsp;·&nbsp; <a href="docs/showcase/screenshots/explore-mobile.webp">Explore catalog</a></p>
+</div>
 </details>
+
+The app uses a dark interface. The banner follows your GitHub light or dark theme. Screens were captured from the running browser app, at mobile and desktop sizes.
 
 ## Install on Android
 
