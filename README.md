@@ -8,11 +8,12 @@
 Your anime library, episode progress, and release calendar in one place.</p>
 
 <p>
-  <a href="https://github.com/md-tech-hacker/CRYS-Showcase/releases/latest"><img alt="Latest CRYS release" src="https://img.shields.io/github/v/release/md-tech-hacker/CRYS-Showcase?sort=semver&amp;style=flat-square&amp;label=release&amp;color=bd5a16&amp;cacheSeconds=300"></a>
+  <a href="https://github.com/md-tech-hacker/CRYS-Showcase/releases/tag/v1.1.4"><img alt="Latest CRYS build" src="https://img.shields.io/github/v/release/md-tech-hacker/CRYS-Showcase?sort=semver&amp;include_prereleases&amp;style=flat-square&amp;label=release&amp;color=bd5a16&amp;cacheSeconds=300"></a>
   <img alt="Platform Android 7.0 and later" src="https://img.shields.io/badge/platform-Android%207.0%2B-232323?style=flat-square">
 </p>
 
-<p><a href="https://github.com/md-tech-hacker/CRYS-Showcase/releases/latest/download/CRYS-Android.apk"><strong>Download APK ↓</strong></a> &nbsp;·&nbsp; <a href="https://github.com/md-tech-hacker/CRYS-Showcase/releases/latest">Release details</a></p>
+<p><a href="https://github.com/md-tech-hacker/CRYS-Showcase/releases/download/v1.1.4/CRYS-Android.apk"><strong>Download v1.1.4 APK ↓</strong></a> &nbsp;·&nbsp; <a href="https://github.com/md-tech-hacker/CRYS-Showcase/releases/tag/v1.1.4">Release details</a></p>
+<p><sub>v1.1.4 is available for Android device testing · <a href="https://github.com/md-tech-hacker/CRYS-Showcase/releases/latest/download/CRYS-Android.apk">Stable APK</a></sub></p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/showcase/hero-dark.webp">
@@ -70,7 +71,7 @@ The app uses a dark interface. The banner follows your GitHub light or dark them
 
 ## Install on Android
 
-1. Download the [latest signed CRYS APK](https://github.com/md-tech-hacker/CRYS-Showcase/releases/latest/download/CRYS-Android.apk) on a device running Android 7.0 or later.
+1. Download the [signed CRYS v1.1.4 APK](https://github.com/md-tech-hacker/CRYS-Showcase/releases/download/v1.1.4/CRYS-Android.apk) on a device running Android 7.0 or later.
 2. Open the APK. If Android prompts you, allow installation from the app that opened the file.
 3. Launch CRYS and sign in with Google. Existing CRYS users can install it over the previous release.
 
